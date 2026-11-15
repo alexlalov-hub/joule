@@ -1,6 +1,6 @@
 # DORA report — Joule
 
-Generated 2026-11-08T12:45:43.816Z · window: last 28 days · 0 merged PRs in window
+Generated 2026-11-15T13:26:52.492Z · window: last 28 days · 0 merged PRs in window
 
 ## Headline
 
